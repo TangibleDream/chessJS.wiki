@@ -2,4 +2,4 @@ Welcome to the chessJS wiki!
 
 ***
 
-Test Repository
+[Test Repository](https://github.com/TangibleDream/chessJS/wiki/Test-Repository)
